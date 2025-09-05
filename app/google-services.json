@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "504400297628",
+    "project_id": "assessment05-43e28",
+    "storage_bucket": "assessment05-43e28.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504400297628:android:7571fd4c4016419cc23759",
+        "android_client_info": {
+          "package_name": "edu.uncc.assessment05"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzldcOqyjvv5rHvTHNzmqg9WojxcBa02Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
